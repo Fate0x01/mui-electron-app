@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 基础重置与占位样式（尽量简洁，便于与 MUI 共存） */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
